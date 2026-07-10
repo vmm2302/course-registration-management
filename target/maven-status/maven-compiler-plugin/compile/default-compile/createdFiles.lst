@@ -1,0 +1,12 @@
+controller\LoginServlet.class
+controller\LogoutServlet.class
+model\CourseRegistration.class
+controller\RegistrationCreateServlet.class
+dao\UserDAO.class
+controller\RegistrationListServlet.class
+controller\RegistrationDeleteServlet.class
+util\DBConnection.class
+dao\RegistrationDAO.class
+controller\RegistrationEditServlet.class
+filter\AuthenticationFilter.class
+model\User.class
